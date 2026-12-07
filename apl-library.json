@@ -1,0 +1,20 @@
+{
+  "name": "espnet_tts_frontend",
+  "package": "espnet_tts_frontend",
+  "version": "1.0.0",
+  "title": "مكتبة espnet_tts_frontend — مكتبة tacotron_cleaner للغة APL للغة APL",
+  "description": "مكتبة tacotron_cleaner للغة APL. كلمات عربية للغة APL تلف حزمة tacotron_cleaner.",
+  "entry": "espnet_tts_frontend_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "espnet_tts_frontend"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "espnet_tts_frontend"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-espnet_tts_frontend"
+}
